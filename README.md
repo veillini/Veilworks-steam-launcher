@@ -10,11 +10,11 @@ Spokoloko launcher do gierek. Wymaga zainstalowanego oficjalnego Steam na Window
 - Biblioteka i znajomi w oficjalnym Steam.
 - Strona gry, instalacja i uruchamianie przez Steam po podaniu numerycznego AppID.
 - Dodatkowo lokalna lista skrotow do plikow EXE i instalatorow.
-- Brak logowania przez SteamIK: uzywa sesji oficjalnego klienta.
+- Brak logowania przez Steam: uzywa sesji oficjalnego klienta.
 
 ## Kompilacja na Windows
 Zainstaluj Rust z https://rustup.rs/ i Visual Studio Build Tools z workload `Desktop development with C++`.
-W PowerShell w folderze projektu:
+W PowerShell w folderze projektu: (kiedys to jako exe wrzuce xd)
 
 ```powershell
 cargo build --release
@@ -35,7 +35,7 @@ Ikona `assets/veilworks-cat.ico` jest osadzana w pliku EXE podczas kompilacji Wi
 powershell -ExecutionPolicy Bypass -File .\Utworz_skrot_na_pulpicie.ps1
 ```
 
-Skrypt tworzy na pulpicie skrot `Veilworks Steam.lnk` z ikona kota. Nie uruchamiaj go przed kompilacja. Nie przenos EXE po utworzeniu skrotu, inaczej skrot przestanie dzialac.
+Skrypt tworzy na pulpicie skrot `Veilworks Steam.lnk` z ikona kota. Nie uruchamiaj go przed kompilacja. Nie przenos EXE po utworzeniu skrotu, inaczej skrot przestanie dzialac!!!
 
 ## Custom UI
 Nowy ciemny interfejs z fioletowym akcentem: panel boczny, zakladki Glowna/Biblioteka/Sklep, baner z ronaldo i yuri, przyciski Steam i pasek statusu. Wersja jest zrodlem Rust i wymaga kompilacji Windows.
